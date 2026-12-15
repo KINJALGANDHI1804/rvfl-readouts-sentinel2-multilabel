@@ -1,0 +1,10 @@
+tensorflow==2.21.0
+numpy
+scipy
+pandas
+pyarrow
+scikit-learn
+matplotlib
+tifffile
+zstandard
+requests
